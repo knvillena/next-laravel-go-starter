@@ -16,16 +16,16 @@ const places = [
         note: "Next.js pages. This welcome page is pages/index.tsx.",
     },
     {
-        path: "backend/src/routes/api.rs",
+        path: "backend/routes/api.go",
         note: "API routes, including GET /api/version.",
     },
     {
-        path: "backend/src/http/handlers/",
+        path: "backend/handlers/",
         note: "Request handlers, organized by resource.",
     },
     {
         path: "backend/database/migrations/",
-        note: "SQL migrations for the database.",
+        note: "Go migrations for the database.",
     },
     {
         path: "deploy/nginx.conf",
